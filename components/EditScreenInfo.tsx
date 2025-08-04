@@ -1,9 +1,9 @@
 import { Text, View } from 'react-native';
 
 export const EditScreenInfo = ({ path }: { path: string }) => {
-  const title = 'Open up the code for this screen:';
+  const title = 'APA POOL LEAGUE APP';
   const description =
-    'Change any of the text, save the file, and your app will automatically update.';
+    'Welcome to the APA Pool League app! This app is designed to help you manage your pool league activities, view schedules, and track scores.';
 
   return (
     <View>
@@ -19,9 +19,9 @@ export const EditScreenInfo = ({ path }: { path: string }) => {
 };
 
 const styles = {
-  codeHighlightContainer: `rounded-md px-1`,
+  codeHighlightContainer: `rounded-md px-1 `,
   getStartedContainer: `items-center mx-12`,
-  getStartedText: `text-lg leading-6 text-center`,
+  getStartedText: `text-lg leading-6 text-center bg-gray-200 p-4 rounded-lg`,
   helpContainer: `items-center mx-5 mt-4`,
   helpLink: `py-4`,
   helpLinkText: `text-center`,
