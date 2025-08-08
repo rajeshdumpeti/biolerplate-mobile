@@ -7,7 +7,7 @@ on:
 
 jobs:
   build-and-test:
-    runs-on: ubuntu-latest
+    runs-on: macos-latest  # Changed to macos-latest for iOS support
 
     steps:
       # Checkout the code
@@ -49,4 +49,11 @@ jobs:
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v4
         with:
-          token: ${{ secrets.CODECOV_TOKEN
+          token: ${{ secrets.CODECOV_TOKEN }}
+          fail_ci_if_error: true
+
+      # Build the app (iOS)
+      - name: Build iOS app
+        run: npx expo run:ios --variant debug
+        env:
+          EXPO_NO_TELEMETRY: 1
