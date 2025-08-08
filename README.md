@@ -3,6 +3,7 @@
 This is a React Native (Expo) mobile application for managing APA Pool League matches, scoring, and schedules. The project follows Clean Architecture, using NativeWind for TailwindCSS styling and Zustand for state management.
 
 ## 📦 Tech Stack
+
 - **Frontend**: React Native (Expo SDK 53), TypeScript
 - **Styling**: TailwindCSS (NativeWind)
 - **State Management**: Zustand
@@ -12,6 +13,7 @@ This is a React Native (Expo) mobile application for managing APA Pool League ma
 - **Environment Strategy**: dev (local), test (staging), master (production)
 
 ## 🗂 Folder Structure
+
 ```
 /src
   ├── api/              # API Clients & Services
@@ -26,13 +28,16 @@ This is a React Native (Expo) mobile application for managing APA Pool League ma
 ```
 
 ## 🚀 Getting Started
+
 1. **Clone the Repo:**
+
    ```bash
    git clone https://github.com/rajeshdumpeti/apa-pool-league-mobile.git
    cd apa-pool-league-mobile
    ```
 
 2. **Install Dependencies:**
+
    ```bash
    npm install
    ```
@@ -45,13 +50,15 @@ This is a React Native (Expo) mobile application for managing APA Pool League ma
    ```
 
 ## 🏗 Environment Branching
-| Branch   | Purpose                  |
-|----------|--------------------------|
-| dev      | Local development        |
-| test     | Staging/QA Environment   |
-| master   | Production Release       |
+
+| Branch | Purpose                |
+| ------ | ---------------------- |
+| dev    | Local development      |
+| test   | Staging/QA Environment |
+| master | Production Release     |
 
 ## 🧑‍💻 Development Flow
+
 1. **Feature Screens** live in `/src/features/`
 2. **Global State** is managed via Zustand in `/src/stores/`
 3. **API Requests** are handled using React Query + Axios under `/src/api/` and `/src/hooks/`
@@ -59,21 +66,16 @@ This is a React Native (Expo) mobile application for managing APA Pool League ma
 5. Navigation is structured under `/src/navigation/`.
 
 ## 📱 Screens
+
 - Home Screen: View Matches (via API)
 - Schedule Screen: List of Scheduled Matches (Upcoming)
 - Scoring Screen: Enter & Submit Scores
 
 ## ⚙️ Configuration Files
+
 - `babel.config.js`: NativeWind Babel Plugin Setup
 - `tailwind.config.js`: Tailwind Content Paths
 - `.eslintrc.js` & `prettier.config.js`: Linting & Formatting Rules
-
-## 🗒️ TODO (Upcoming)
-- API Integration for Live Matches & Scoring
-- Zustand State for Selected Match & Scoring
-- User Authentication Flow
-- Environment-Specific Config for API Endpoints
-- Deploy to TestFlight & Play Store
 
 ---
 
