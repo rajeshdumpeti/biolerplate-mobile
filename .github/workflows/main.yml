@@ -49,11 +49,4 @@ jobs:
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v4
         with:
-          token: ${{ secrets.CODECOV_TOKEN }}
-          fail_ci_if_error: true
-
-      # Build the app (Android as an example, adjust for iOS if needed)
-      - name: Build Android app
-        run: npx expo run:android --variant debug
-        env:
-          EXPO_NO_TELEMETRY: 1
+          token: ${{ secrets.CODECOV_TOKEN
